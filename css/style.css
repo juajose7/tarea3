@@ -1,0 +1,116 @@
+body {
+    background-color: #d4e117;
+    margin: 20px;
+}
+.bloque {
+    background-color: #1a5fb4;
+    color: white;
+    display: flex;
+    align-items: center;
+    border-radius: 13px; 
+}
+.contenedor {
+    width: 850px;
+}
+
+.fila {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+}
+.nombre { 
+    width: 100%; 
+    height: 85px; 
+    font-size: 40px; 
+    font-weight: bold; 
+    padding-left: 1px; }
+.t { 
+    flex: 1; 
+    height: 65px; }
+.larga { 
+    width: 70%; 
+    height: 65px; }
+.corta { 
+    width: 34%; 
+    height: 65px; }
+.lateral { 
+    width: 30%; 
+    height: 180px; }
+.contenedor-azul-caras { 
+    width: 70%; 
+    height: 180px; 
+    justify-content: space-around; }
+
+.area-cara {
+    width: 140px;
+    height: 120px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circulo-verde {
+    width: 90px;
+    height: 90px;
+    background-color: #44ce1b;
+    border-radius: 50%; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.oreja {
+    width: 40px;
+    height: 55px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    top: -14px;
+}
+.o-izq { 
+    left: 0px; }
+.o-der { 
+    right: 0px; }
+.ojos-f { 
+    display: flex;
+    gap: 15px; }
+.ojo-negro { 
+    width: 18px; 
+    height: 18px; 
+    background-color: black; 
+    border-radius: 50%; 
+}
+.boca-negra { 
+    width: 40px; 
+    height: 8px; 
+    background-color: black; 
+    border-radius: 50%; 
+}
+.cuadrado-f { 
+    width: 30%; 
+    height: 260px; 
+}
+.grupo-web2 { 
+    width: 70%; 
+    display: flex; 
+    gap: 12px; 
+}
+.barra-v { 
+    width: 60px; 
+    height: 260px; 
+}
+.col-derecha { 
+    flex: 1; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 12px; }
+.barra-h { 
+    height: 60px; 
+}
+.texto-web2 { 
+    flex: 1; 
+    font-size: 55px; 
+    font-weight: bold; 
+    justify-content: center; }
